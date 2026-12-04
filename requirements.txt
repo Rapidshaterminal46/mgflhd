@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+anthropic>=0.70
+pydantic>=2.7
+requests>=2.31
+alpaca-py>=0.30   # stocks mode only
